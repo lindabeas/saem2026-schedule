@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>SAEM 2026 Schedule</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="header-top">
+
+    <img src="images/block-m.png" class="m-logo">
+
+    <div>
+
+      <h1>University of Michigan</h1>
+
+      <h2>Department of Emergency Medicine at SAEM 2026</h2>
+
+      <h3>Atlanta, Georgia - May 18-21, 2026</h3>
+
+    </div>
+
+    <img src="images/saem26-logo.png" class="saem-logo">
+
+  </div>
+
+</header>
+
+<div class="controls">
+
+  <input
+    type="text"
+    id="searchBar"
+    placeholder="Search presenter, title, topic, session..."
+  >
+
+  <div class="button-row">
+
+    <button onclick="showAll()">
+      Entire Schedule
+    </button>
+
+    <button onclick="showMySchedule()">
+      My Schedule
+    </button>
+
+    <button onclick="showNow()">
+      Now Happening
+    </button>
+
+    <button onclick="showNext()">
+      Happening Next
+    </button>
+
+  </div>
+
+</div>
+
+<div id="scheduleContainer"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
